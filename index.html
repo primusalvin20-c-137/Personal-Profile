@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #3b82f633 0%, transparent 70%);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            z-index: 1000;
+        }
+
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            padding: 10px 25px;
+            margin: 0 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            background: #3b82f6;
+            border-color: #3b82f6;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 50px;
+            margin-bottom: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+        }
+
+        #img-div {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        #image {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #3b82f6;
+            box-shadow: 0 0 30px rgba(59, 130, 246, 0.2);
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            height: 2px;
+            flex: 1;
+            background: linear-gradient(to right, #3b82f6, transparent);
+            margin-left: 20px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            background: rgba(255, 255, 255, 0.05);
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .education-item h4 {
+            color: #93c5fd;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            color: #64748b;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .nav-btn { margin: 5px; width: 80%; }
+            section { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Alvin Kipchichir</h1>
+        <p>Computer Science Student | Tech Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about" class="nav-btn">About Me</a>
+        <a href="#qualifications" class="nav-btn">Qualifications</a>
+        <a href="#education" class="nav-btn">Education</a>
+    </nav>
+
+    <main id="main">
+        <section id="img-div">
+            <img id="image" src="profile.jpg" alt="Your Profile Picture">
+            <p style="margin-top: 15px; color: #94a3b8;">Nyeri, Kenya</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a passionate technology student with a strong interest in software development, data 
+                structures, and the digital economy. I enjoy solving complex problems through clean code 
+                and innovative design. When I'm not coding, I'm likely following the latest 
+                trends in global football or exploring the Kenyan automotive market.</p>
+        </section>
+
+        <section id="qualifications">
+            <h2>Qualifications & Skills</h2>
+            <ul>
+                <li><strong>Programming:</strong> Proficient in C, C++, and Front end Web development.</li>
+                <li><strong>Databases:</strong> Experience with SQL and Relational Database Management.</li>
+                <li><strong>Problem Solving:</strong> Strong understanding of Data Structures and Algorithms.</li>
+                <li><strong>Financial Literacy:</strong> Knowledgeable in budgeting and Kenyan investment landscapes.</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <ul>
+                    <li>
+                        <h4>University Degree Program</h4>
+                        <p>Pursuing a degree in Computer Science / IT</p>
+                        <small>Achievement:Full Web Developer</small>
+                    </li>
+                    <li>
+                        <h4>Secondary Education</h4>
+                        <p>Completed Kenya Certificate of Secondary Education (KCSE)</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;  Designed & Developed by Alvin Kemboi</p>
+    </footer>
+
+</body>
+</html>
